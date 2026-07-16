@@ -1,0 +1,10 @@
+.env
+config.local.*
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+work/
+.venv/
+*.egg-info/
+*.sqlite3

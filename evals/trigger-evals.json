@@ -1,0 +1,36 @@
+{
+  "skill_name": "jz-site-observability",
+  "eval_type": "trigger",
+  "cases": [
+    {
+      "prompt": "接入站点统计和搜索",
+      "should_trigger": true,
+      "action": "onboard"
+    },
+    {
+      "prompt": "添加转化埋点",
+      "should_trigger": true,
+      "action": "conversion"
+    },
+    {
+      "prompt": "配置 IndexNow",
+      "should_trigger": true,
+      "action": "indexnow"
+    },
+    {
+      "prompt": "查看站点指标",
+      "should_trigger": true,
+      "action": "metrics"
+    },
+    {
+      "prompt": "检查站点速度",
+      "should_trigger": true,
+      "action": "speed"
+    },
+    {
+      "prompt": "做一件不属于这个产品域的普通任务",
+      "should_trigger": false,
+      "action": null
+    }
+  ]
+}

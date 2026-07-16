@@ -1,0 +1,35 @@
+{
+  "skill_name": "jz-site-observability",
+  "actions": [
+    {
+      "name": "onboard",
+      "reference": "references/onboard.md",
+      "source": "ship/jz-setup-site-analytics",
+      "description": "接入统计、搜索、Clarity 和 Sentry"
+    },
+    {
+      "name": "conversion",
+      "reference": "references/conversion.md",
+      "source": "ship/jz-setup-conversion-tracking",
+      "description": "设计并实现转化漏斗事件"
+    },
+    {
+      "name": "indexnow",
+      "reference": "references/indexnow.md",
+      "source": "ship/jz-setup-indexnow",
+      "description": "添加 IndexNow key、URL 收集和提交"
+    },
+    {
+      "name": "metrics",
+      "reference": "references/metrics.md",
+      "source": "ship/jz-get-site-metrics",
+      "description": "读取多 provider 站点指标"
+    },
+    {
+      "name": "speed",
+      "reference": "references/speed.md",
+      "source": "ship/jz-check-site-speed",
+      "description": "诊断 PageSpeed、CrUX 和 RUM"
+    }
+  ]
+}

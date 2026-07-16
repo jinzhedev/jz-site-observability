@@ -1,0 +1,136 @@
+{
+  "legacy_skills": [
+    "jz-setup-site-analytics",
+    "jz-setup-conversion-tracking",
+    "jz-setup-indexnow",
+    "jz-get-site-metrics",
+    "jz-check-site-speed"
+  ],
+  "files": [
+    {
+      "source": "jz-setup-site-analytics/SKILL.md",
+      "target": "references/onboard.md"
+    },
+    {
+      "source": "jz-setup-site-analytics/agents/openai.yaml",
+      "target": "agents/openai.yaml"
+    },
+    {
+      "source": "jz-setup-site-analytics/assets/site-integrations.schema.json",
+      "target": "assets/onboard/site-integrations.schema.json"
+    },
+    {
+      "source": "jz-setup-site-analytics/evals/trigger-evals.json",
+      "target": "evals/legacy-onboard-trigger-evals.json"
+    },
+    {
+      "source": "jz-setup-site-analytics/references/bing-webmaster.md",
+      "target": "references/onboard-bing-webmaster.md"
+    },
+    {
+      "source": "jz-setup-site-analytics/references/clarity.md",
+      "target": "references/onboard-clarity.md"
+    },
+    {
+      "source": "jz-setup-site-analytics/references/indexnow.md",
+      "target": "references/onboard-indexnow.md"
+    },
+    {
+      "source": "jz-setup-site-analytics/references/search-console.md",
+      "target": "references/onboard-search-console.md"
+    },
+    {
+      "source": "jz-setup-site-analytics/references/sentry.md",
+      "target": "references/onboard-sentry.md"
+    },
+    {
+      "source": "jz-setup-site-analytics/references/umami.md",
+      "target": "references/onboard-umami.md"
+    },
+    {
+      "source": "jz-setup-conversion-tracking/SKILL.md",
+      "target": "references/conversion.md"
+    },
+    {
+      "source": "jz-setup-conversion-tracking/agents/openai.yaml",
+      "target": "agents/openai.yaml"
+    },
+    {
+      "source": "jz-setup-conversion-tracking/references/attribution.md",
+      "target": "references/conversion-attribution.md"
+    },
+    {
+      "source": "jz-setup-conversion-tracking/references/clarity.md",
+      "target": "references/conversion-clarity.md"
+    },
+    {
+      "source": "jz-setup-conversion-tracking/references/google-ads.md",
+      "target": "references/conversion-google-ads.md"
+    },
+    {
+      "source": "jz-setup-conversion-tracking/references/umami.md",
+      "target": "references/conversion-umami.md"
+    },
+    {
+      "source": "jz-setup-indexnow/SKILL.md",
+      "target": "references/indexnow.md"
+    },
+    {
+      "source": "jz-setup-indexnow/agents/openai.yaml",
+      "target": "agents/openai.yaml"
+    },
+    {
+      "source": "jz-setup-indexnow/assets/indexnow-collect-urls.template.ts",
+      "target": "assets/indexnow/indexnow-collect-urls.template.ts"
+    },
+    {
+      "source": "jz-setup-indexnow/assets/indexnow-doc.template.md",
+      "target": "assets/indexnow/indexnow-doc.template.md"
+    },
+    {
+      "source": "jz-setup-indexnow/assets/indexnow-submit.template.ts",
+      "target": "assets/indexnow/indexnow-submit.template.ts"
+    },
+    {
+      "source": "jz-setup-indexnow/evals/trigger-evals.json",
+      "target": "evals/legacy-indexnow-trigger-evals.json"
+    },
+    {
+      "source": "jz-setup-indexnow/references/adaptation-checklist.md",
+      "target": "references/indexnow-adaptation-checklist.md"
+    },
+    {
+      "source": "jz-get-site-metrics/SKILL.md",
+      "target": "references/metrics.md"
+    },
+    {
+      "source": "jz-get-site-metrics/agents/openai.yaml",
+      "target": "agents/openai.yaml"
+    },
+    {
+      "source": "jz-get-site-metrics/scripts/get_analytics.py",
+      "target": "scripts/metrics/get_analytics.py"
+    },
+    {
+      "source": "jz-check-site-speed/SKILL.md",
+      "target": "references/speed.md"
+    },
+    {
+      "source": "jz-check-site-speed/agents/openai.yaml",
+      "target": "agents/openai.yaml"
+    },
+    {
+      "source": "jz-check-site-speed/references/astro.md",
+      "target": "references/speed-astro.md"
+    },
+    {
+      "source": "jz-check-site-speed/references/tanstack-start.md",
+      "target": "references/speed-tanstack-start.md"
+    },
+    {
+      "source": "jz-check-site-speed/scripts/check_pagespeed.py",
+      "target": "scripts/speed/check_pagespeed.py"
+    }
+  ],
+  "dropped": []
+}

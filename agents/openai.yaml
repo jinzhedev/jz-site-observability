@@ -1,0 +1,4 @@
+interface:
+  display_name: "jz-site-observability"
+  short_description: "统一处理站点统计、搜索收录、转化埋点、IndexNow、指标查询和性能诊断。"
+  default_prompt: "使用 $jz-site-observability 判断应走哪个 action，只加载对应流程并验证结果。"
